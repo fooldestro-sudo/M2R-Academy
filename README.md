@@ -1,4 +1,4 @@
-# M2R-Academy — Static Learning Platform
+# FSociety — Static Learning Platform
 
 Arabic-first multi-page academy (Programming, Web, Chess + Cybersecurity soon).
 Vanilla HTML + CSS + JS. No backend code, no build step, no npm — push to
@@ -13,12 +13,20 @@ WhatsApp). Firebase free Spark powers accounts, leaderboard, and admin infra.
 ├── index.html about.html courses.html track.html enroll.html watch.html
 ├── projects.html contact.html login.html signup.html profile.html
 ├── leaderboard.html admin.html 404.html
-├── assets/ styles.css site.js firebase.js auth.js profile.js
+├── assets/ styles.css site.js fsociety-ui.js firebase.js auth.js profile.js
 │          leaderboard.js admin.js player.js logo.svg founders/
 ├── data/ courses.json projects.json settings.json
 ├── firebase-rules.md sitemap.xml robots.txt
 └── README.md M2R-Spec.md target001.md
 ```
+
+`assets/fsociety-ui.js` is a progressive enhancement layer: it mounts a Vue 3
+status widget and a Three.js hero scene from pinned CDNs. If a CDN or WebGL is
+unavailable, the original static content and navigation remain usable.
+
+Intentional legacy identifiers are preserved for compatibility, not as old
+branding: the `/M2R-Academy/` GitHub Pages path, `window.M2R*` aliases,
+`m2r-*` localStorage keys, and Firebase project id `m2r-academy`.
 
 ## Firebase Setup (live — `m2r-academy`)
 

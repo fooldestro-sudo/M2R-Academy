@@ -1,4 +1,4 @@
-# Firebase Rules — M2R-Academy (`m2r-academy`)
+# Firebase Rules — FSociety (`m2r-academy`)
 
 Paste these in Firebase Console. Project uses Compat SDK `10.12.0`, no backend.
 

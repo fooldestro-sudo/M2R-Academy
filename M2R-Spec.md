@@ -1,7 +1,7 @@
-# M2R-Academy — Full Build Specification
+# FSociety — Full Build Specification
 
 > **Purpose:** Hand this file to OpenCode to build the entire project from scratch or complete with changes
-> **Project name:** M2R-Academy
+> **Project name:** FSociety
 > **Guiding rule:** No backend, no build step, no extra tools — plain files on GitHub Pages.
 > **Language:** Arabic (RTL) primary, English toggle available. (UI text will be in Arabic, but this spec is written in English.)
 
@@ -9,8 +9,8 @@
 
 ## 1. Academy Identity
 
-- **Name:** M2R-Academy
-- **Founders:** Mustafa, Malak, Rahma (initials: M2R)
+- **Name:** FSociety
+- **Founders:** Mustafa, Malak, Rahma (legacy initials retired; compatibility aliases preserved)
 - **Tagline:** "Learn. Practice. Master."
 - **Mission:** Provide high-quality programming and chess courses in Arabic — paid courses, details and pricing on WhatsApp.
 - **Target audience:** Arabic-speaking learners in Egypt and the Middle East.
@@ -25,7 +25,7 @@
 | :--- | :--- | :--- |
 | **HTML** | Vanilla HTML5, multi-page | SPA |
 | **CSS** | Vanilla CSS3 (custom properties) | Tailwind, Bootstrap |
-| **JS** | Vanilla ES6+ (no modules, no bundler) | React, Vue, TypeScript-compiled |
+| **JS** | Vanilla ES6+ plus pinned CDN progressive enhancements (no bundler) | React, TypeScript-compiled |
 | **Data** | JSON files loaded via `fetch()` with inline-JSON fallback for `file://` | Backend, databases |
 | **Fonts** | Google Fonts (Cairo for Arabic, Inter for English) with system-font fallback | — |
 | **Build** | None — files pushed directly to GitHub Pages | Webpack, Vite, npm build |
@@ -56,13 +56,14 @@ M2R-Academy/
 ├── assets/
 │   ├── styles.css          # All styles (shared)
 │   ├── site.js             # Header/nav/footer injection + i18n + auth slot
+│   ├── fsociety-ui.js      # Vue status widget + Three.js hero enhancement
 │   ├── firebase.js         # Firebase Compat init (m2r-academy config)
 │   ├── auth.js             # M2RAuth: signup/login/logout, enroll sync, banned check
 │   ├── profile.js          # Profile logic (only in profile.html)
 │   ├── leaderboard.js      # Leaderboard logic (only in leaderboard.html)
 │   ├── admin.js            # Admin logic (only in admin.html)
 │   ├── player.js           # Video player logic (only in watch.html)
-│   └── logo.svg            # M2R logo (inline SVG preferred over PNG)
+│   └── logo.svg            # FSociety logo (inline SVG preferred over PNG)
 ├── data/
 │   ├── courses.json        # Full course catalogue (4 tracks)
 │   ├── projects.json       # Student projects
@@ -76,20 +77,19 @@ M2R-Academy/
 
 ## 4. Design System
 
-### Colors (CSS Variables in `:root` — Falcon-inspired ink + emerald)
+### Colors (CSS Variables in `:root` — FSociety near-black + phosphor green)
 ```css
---bg-primary: #080a09;      /* Near-black green-tinted ink */
---bg-secondary: #0d1310;    /* Panel */
---bg-card: #101812;         /* Cards */
---accent: #22c55e;          /* Emerald brand */
---accent-hover: #4ade80;    /* Light emerald */
---sand: #e3d6c1;            /* Serif quote accent */
---text-primary: #f0f4ef;    /* Off-white */
---text-secondary: #9db3a4;  /* Muted sage */
---success: #22c55e;
+--bg-primary: #050505;      /* Near-black */
+--bg-secondary: #0A0F0B;    /* Panel */
+--bg-card: #0E140F;         /* Cards */
+--accent: #00FF66;          /* Phosphor green brand */
+--accent-hover: #6BFF9E;    /* Light phosphor green */
+--text-primary: #E8FFEF;    /* Off-white */
+--text-secondary: #8FB79A;  /* Muted sage */
+--success: #00FF66;
 --warning: #f59e0b;
 --danger: #ef4444;
---border: #1f2b24;
+--border: #173322;
 ```
 
 ### Typography
@@ -126,11 +126,11 @@ Every page includes:
 - Mobile hamburger menu
 
 ### Footer Content
-- **Column 1:** About M2R-Academy (2 lines)
+- **Column 1:** About FSociety (2 lines)
 - **Column 2:** Quick links (all pages)
 - **Column 3:** 4 Tracks list
 - **Column 4:** Source channels (credited)
-- **Bottom bar:** Copyright © 2025 M2R-Academy | Disclaimer
+- **Bottom bar:** Copyright © 2025 FSociety | Disclaimer
 
 ---
 
@@ -139,7 +139,7 @@ Every page includes:
 ### `index.html` — Landing
 Sections (in order):
 1. **Hero:** Academy name + tagline + CTA button "Start Learning"
-2. **What is M2R-Academy:** 2-3 sentences
+2. **What is FSociety:** 2-3 sentences
 3. **Our Target:** 3 bullet points
 4. **Tracks Preview:** 3 cards (Programming, Web, Chess) + Cybersec (SOON) card
 5. **Projects Preview:** 3 latest student projects
@@ -187,7 +187,7 @@ Sections (in order):
   - `disablekb: 1`
   - `vq: 'hd720'` + per-video `suggestedQuality` (720p default, adaptive respected)
 - Custom controls: play/pause, seek, volume, quality picker (Auto/720p/480p/360p)
-- Watermark overlay: "M2R Academy • Protected"
+- Watermark overlay: "FSociety • Protected"
 - Click shield (prevent right-click, drag, and any iframe interaction)
 - Sectioned playlist sidebar (list of videos in the track)
 - Progress saved to `localStorage.eduportal.progress`
@@ -199,7 +199,7 @@ Sections (in order):
 
 ### `contact.html` — Contact
 - Founder card (Mustafa) with WhatsApp button:
-  `https://wa.me/201094578070?text=Hello%20M2R-Academy%2C%20I%27m%20a%20student%20and%20I%20need%20help%20with%3A%20`
+  `https://wa.me/201094578070?text=Hello%20FSociety%2C%20I%27m%20a%20student%20and%20I%20need%20help%20with%3A%20`
 - Source channels list
 
 ### `404.html` — Not Found
@@ -337,7 +337,7 @@ const i18n = {
   - Right-click disabled
   - Drag disabled
   - `pointer-events: none` on the iframe + transparent click shield
-  - Watermark overlay ("M2R Academy • Protected")
+  - Watermark overlay ("FSociety • Protected")
 
 ---
 
@@ -372,7 +372,7 @@ Before marking the project as done, verify:
 ## 13. What NOT to Do
 
 - ❌ No `package.json`, no `node_modules`
-- ❌ No React, Vue, Angular, Svelte
+- ❌ No React, Angular, Svelte; pinned Vue 3 + Three.js CDN progressive enhancement is allowed via `assets/fsociety-ui.js`
 - ❌ No Tailwind, Bootstrap, or any CSS framework
 - ❌ No TypeScript compilation
 - ❌ No backend, no database
@@ -406,12 +406,13 @@ Before marking the project as done, verify:
 ## 15. Final Deliverable
 
 A complete, working, multi-page static website hosted on GitHub Pages, with:
-- 9 HTML pages
+- 14 HTML pages
 - 1 shared CSS file
-- 2 shared JS files
-- 2 JSON data files
-- 1 logo (SVG)
+- Shared JS modules including `site.js`, `firebase.js`, `auth.js` and the `fsociety-ui.js` Vue 3 + Three.js progressive enhancement module
+- 3 JSON data files
+- 1 FSociety logo (SVG)
 - Arabic-first with English toggle
-- No accounts, no backend, no build step
+- Firebase Auth/Firestore/Storage for accounts, leaderboard, admin and profile (with localStorage fallbacks)
+- No backend code and no build step
 
 **Ready to be handed to OpenCode for execution.**
