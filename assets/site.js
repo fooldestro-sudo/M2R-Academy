@@ -1,5 +1,5 @@
-/* M2R-Academy shared chrome: header/footer injection + AR/EN i18n.
-   No globals leak except window.M2R. Depends on nothing. */
+/* FSociety shared chrome: header/footer injection + AR/EN i18n.
+   Globals: window.M2R (unchanged API) and window.FSociety (public namespace). Depends on nothing. */
 (function () {
   'use strict';
 
@@ -8,22 +8,22 @@
   var I18N = {
     ar: {
       'skip': 'تخطَّ إلى المحتوى',
-      'brand': 'M2R-Academy',
+      'brand': 'FSociety',
       'nav.home': 'الرئيسية', 'nav.about': 'من نحن', 'nav.courses': 'الكورسات',
       'nav.projects': 'المشاريع', 'nav.leaderboard': 'الترتيب', 'nav.contact': 'اتصل بنا',
       'nav.login': 'دخول', 'nav.signup': 'حساب جديد', 'nav.profile': 'حسابي',
       'nav.admin': 'الإدارة', 'nav.logout': 'خروج', 'nav.menu': 'القائمة',
       'lang.name': 'EN',
-      'footer.about_t': 'عن M2R-Academy',
+      'footer.about_t': 'عن FSociety',
       'footer.about_x': 'أكاديمية عربية: برمجة وشطرنج باللهجة المصرية — التفاصيل والأسعار على واتساب.',
       'footer.links_t': 'روابط سريعة', 'footer.tracks_t': 'التراكات', 'footer.sources_t': 'المصادر',
-      'footer.rights': '© 2025 M2R-Academy — جميع الحقوق محفوظة.',
+      'footer.rights': '© 2025 FSociety — جميع الحقوق محفوظة.',
       'footer.disclaimer': 'محتوى تعليمي فقط — المحتوى المرئي ملك أصحابه.',
-      'hero.badge': 'أكاديمية عربية • باللهجة المصرية • التفاصيل واتساب',
+      'hero.badge': 'FSociety • أكاديمية عربية • باللهجة المصرية • التفاصيل واتساب',
       'hero.title': 'تعلّم. <span>تدرّب.</span> احترف.',
-      'hero.sub': 'M2R-Academy: برمجة وشطرنج — كورسات مرتبة من الصفر للاحتراف، من غير حسابات ولا تعقيد.',
+      'hero.sub': 'FSociety: برمجة وشطرنج — كورسات مرتبة من الصفر للاحتراف، من غير حسابات ولا تعقيد.',
       'hero.cta_courses': 'ابدأ التعلم', 'hero.cta_how': 'إزاي بيشتغل؟',
-      'what.t': 'إيه هي M2R-Academy؟',
+      'what.t': 'إيه هي FSociety؟',
       'what.x': 'منصة تعليمية أسسها مصطفى وملك ورحمة عشان أي حد عربي يتعلّم البرمجة والشطرنج — بترتيب واضح ومحتوى مختار بعناية من أفضل القنوات المصرية. الكورسات مدفوعة والتفاصيل والأسعار على واتساب.',
       'target.t': 'هدفنا',
       'target.1': 'تعليم عربي يوصل لأي حد في مصر والوطن العربي — الأسعار والتفاصيل على واتساب.',
@@ -45,7 +45,7 @@
       'common.load_fail': 'المحتوى متحملش. اتأكد من النت وحاول تاني.',
       'about.hero_t': 'من نحن', 'about.hero_s': 'قصتنا وهدفنا وطريقتنا.',
       'story.t': 'قصتنا',
-      'story.x': 'بدأت M2R-Academy بفكرة بسيطة من مصطفى وملك ورحمة: المحتوى العربي الكويس موجود بس متبعتر — فجمعنا أحسن الكورسات المصرية ورتبناها في تراكات واضحة. الكورسات مدفوعة — للتفاصيل والأسعار كلمنا واتساب.',
+      'story.x': 'بدأت FSociety بفكرة بسيطة من مصطفى وملك ورحمة: المحتوى العربي الكويس موجود بس متبعتر — فجمعنا أحسن الكورسات المصرية ورتبناها في تراكات واضحة. الكورسات مدفوعة — للتفاصيل والأسعار كلمنا واتساب.',
       'mission.t': 'مهمتنا', 'mission.x': 'نخلي أي شاب عربي يقدر يتعلّم مهارة حقيقية توصله لسوق الشغل.',
       'vision.t': 'رؤيتنا', 'vision.x': 'أكبر مجتمع تعلّم عربي: ناس بتتعلم، بتنافس، وبتشتغل.',
       'method.t': 'طريقة المذاكرة',
@@ -77,7 +77,7 @@
       'enroll.err_wrong': 'الكود غلط. حاول تاني.',
       'enroll.ok': 'اتفتح! بالتوفيق 🎉',
       'enroll.hint': 'كود التراك — يبدأ بـ “{prefix}”.',
-      'enroll.wa_msg': 'أهلاً M2R-Academy، كود التسجيل بتاعي: {code} ({title})',
+      'enroll.wa_msg': 'أهلاً FSociety، كود التسجيل بتاعي: {code} ({title})',
       'watch.back': '← رجوع للكورس', 'watch.playlist_t': 'محتوى الكورس',
       'watch.unavailable': 'الفيديو مش متاح حالياً. جرّب اللي بعده.',
       'watch.next': 'الفيديو التالي ←',
@@ -112,32 +112,32 @@
       'admin.add': 'ضيف', 'admin.del': 'امسح', 'admin.ban': 'حظر', 'admin.unban': 'فك الحظر',
       'admin.banned': 'محظور', 'admin.title_ph': 'العنوان', 'admin.del_confirm': 'متأكد؟',
       'contact.t': 'اتصل بنا', 'contact.sub': 'كلمنا في أي وقت — بنرد بسرعة.',
-      'contact.founder': 'مصطفى — مؤسس الأكاديمية',
+      'contact.founder': 'مصطفى — مؤسس FSociety',
       'contact.wa': 'كلمنا واتساب', 'contact.channels_t': 'قنوات المحتوى',
       'contact.projects_note': 'عندك مشروع؟ ابعته وهنعرضه باسمك.',
       'join.t': 'انضم لينا النهارده',
-      'join.x': 'ابدأ رحلتك مع M2R-Academy — كلمنا واتساب واعرف التفاصيل والأسعار.',
+      'join.x': 'ابدأ رحلتك مع FSociety — كلمنا واتساب واعرف التفاصيل والأسعار.',
       'e404.t': 'الصفحة مش موجودة', 'e404.x': 'اللينك ده مودّيش لحتة.',
       'e404.home': '← رجوع للرئيسية'
     },
     en: {
       'skip': 'Skip to content',
-      'brand': 'M2R-Academy',
+      'brand': 'FSociety',
       'nav.home': 'Home', 'nav.about': 'About', 'nav.courses': 'Courses',
       'nav.projects': 'Projects', 'nav.leaderboard': 'Ranks', 'nav.contact': 'Contact',
       'nav.login': 'Log in', 'nav.signup': 'Sign up', 'nav.profile': 'Profile',
       'nav.admin': 'Admin', 'nav.logout': 'Log out', 'nav.menu': 'Menu',
       'lang.name': 'عربي',
-      'footer.about_t': 'About M2R-Academy',
+      'footer.about_t': 'About FSociety',
       'footer.about_x': 'An Arabic academy: programming and chess in Egyptian Arabic — details and pricing on WhatsApp.',
       'footer.links_t': 'Quick links', 'footer.tracks_t': 'Tracks', 'footer.sources_t': 'Sources',
-      'footer.rights': '© 2025 M2R-Academy — All rights reserved.',
+      'footer.rights': '© 2025 FSociety — All rights reserved.',
       'footer.disclaimer': 'Educational content only — videos belong to their owners.',
-      'hero.badge': 'Arabic • Egyptian dialect • Details on WhatsApp',
+      'hero.badge': 'FSociety • Arabic • Egyptian dialect • Details on WhatsApp',
       'hero.title': 'Learn. <span>Practice.</span> Master.',
-      'hero.sub': 'M2R-Academy: programming and chess — ordered courses from zero to pro, no accounts, no hassle.',
+      'hero.sub': 'FSociety: programming and chess — ordered courses from zero to pro, no accounts, no hassle.',
       'hero.cta_courses': 'Start learning', 'hero.cta_how': 'How it works',
-      'what.t': 'What is M2R-Academy?',
+      'what.t': 'What is FSociety?',
       'what.x': 'A learning platform founded by Mustafa, Malak and Rahma so any Arabic speaker can learn programming and chess — curated Egyptian content in clear tracks. Courses are paid — details and pricing on WhatsApp.',
       'target.t': 'Our target',
       'target.1': 'Arabic education for everyone in Egypt and the Middle East — details and pricing on WhatsApp.',
@@ -159,7 +159,7 @@
       'common.load_fail': 'Content failed to load. Check connection and retry.',
       'about.hero_t': 'About us', 'about.hero_s': 'Our story, goal and method.',
       'story.t': 'Our story',
-      'story.x': 'M2R-Academy started with a simple idea from Mustafa, Malak and Rahma: good Arabic content exists but scattered — so we gathered the best Egyptian courses into clear tracks. Courses are paid — contact us on WhatsApp for details and pricing.',
+      'story.x': 'FSociety started with a simple idea from Mustafa, Malak and Rahma: good Arabic content exists but scattered — so we gathered the best Egyptian courses into clear tracks. Courses are paid — contact us on WhatsApp for details and pricing.',
       'mission.t': 'Mission', 'mission.x': 'Help any Arab youth gain a real skill for the job market.',
       'vision.t': 'Vision', 'vision.x': 'The biggest Arab learning community: learning, competing, working.',
       'method.t': 'Learning method',
@@ -190,7 +190,7 @@
       'enroll.err_wrong': 'Wrong code. Try again.',
       'enroll.ok': 'Unlocked! Good luck 🎉',
       'enroll.hint': 'Track code — starts with “{prefix}”.',
-      'enroll.wa_msg': 'Hello M2R-Academy, my enrollment code is: {code} ({title})',
+      'enroll.wa_msg': 'Hello FSociety, my enrollment code is: {code} ({title})',
       'watch.back': '← Back to course', 'watch.playlist_t': 'Course content',
       'watch.unavailable': 'Video unavailable now. Try the next one.',
       'watch.next': 'Next video →',
@@ -225,11 +225,11 @@
       'admin.add': 'Add', 'admin.del': 'Delete', 'admin.ban': 'Ban', 'admin.unban': 'Unban',
       'admin.banned': 'Banned', 'admin.title_ph': 'Title', 'admin.del_confirm': 'Sure?',
       'contact.t': 'Contact us', 'contact.sub': 'Message anytime — we reply fast.',
-      'contact.founder': 'Mustafa — Academy founder',
+      'contact.founder': 'Mustafa — FSociety founder',
       'contact.wa': 'Chat on WhatsApp', 'contact.channels_t': 'Content channels',
       'contact.projects_note': 'Have a project? Send it and we will feature you.',
       'join.t': 'Join us today',
-      'join.x': 'Start your journey with M2R-Academy — message us on WhatsApp for details and pricing.',
+      'join.x': 'Start your journey with FSociety — message us on WhatsApp for details and pricing.',
       'e404.t': 'Page not found', 'e404.x': 'This link leads nowhere.',
       'e404.home': '← Back home'
     }
@@ -274,6 +274,11 @@
     try { window.localStorage.setItem(LANG_KEY, lang === 'en' ? 'en' : 'ar'); } catch (e) {}
     renderChrome();
     applyI18n();
+    try {
+      if (window.CustomEvent) {
+        window.dispatchEvent(new CustomEvent('fsociety:langchange', { detail: { lang: getLang() } }));
+      }
+    } catch (e) {}
     listeners.forEach(function (fn) { try { fn(getLang()); } catch (e) {} });
   }
 
@@ -362,7 +367,7 @@
       h.innerHTML =
         '<div class="site-header__inner">' +
         '<a class="site-header__brand" href="index.html">' +
-        '<img class="site-header__logo" src="assets/logo.svg?v=2" alt="M2R" />' +
+        '<img class="site-header__logo" src="assets/logo.svg?v=2" alt="FSociety" />' +
         '<span>' + esc(t('brand')) + '</span></a>' +
         '<button class="hamburger" id="nav-toggle" aria-label="' + esc(t('nav.menu')) + '">☰</button>' +
         '<nav class="site-nav" id="site-nav" aria-label="main">' +
@@ -401,6 +406,13 @@
         return '<li><a href="track.html?track=' + m.id + '">' + m.icon +
           ' <span data-track-name="' + m.id + '">' + m.id + '</span></a></li>';
       }).join('') + '</ul>';
+      // Preserve the mounted Vue widget across footer re-renders (language toggle).
+      var existingStatus = document.getElementById('fsociety-status');
+      var preservedStatus = null;
+      if (existingStatus && existingStatus.parentNode === f) {
+        preservedStatus = existingStatus;
+        f.removeChild(preservedStatus);
+      }
       f.className = 'site-footer';
       f.innerHTML =
         '<div class="site-footer__inner"><div><h3>' + esc(t('brand')) + '</h3>' +
@@ -412,6 +424,21 @@
         '<li>Takkat Chess</li><li>Udemy</li></ul></div></div>' +
         '<div class="site-footer__bottom">' + esc(t('footer.rights')) + '<br>' +
         esc(t('footer.disclaimer')) + '</div>';
+      if (preservedStatus) {
+        f.appendChild(preservedStatus);
+      } else if (!document.getElementById('fsociety-status')) {
+        var statusHost = document.createElement('div');
+        statusHost.id = 'fsociety-status';
+        f.appendChild(statusHost);
+      }
+    }
+    if (!document.getElementById('fsociety-ui-script')) {
+      var uiScript = document.createElement('script');
+      uiScript.id = 'fsociety-ui-script';
+      uiScript.type = 'text/javascript';
+      uiScript.src = 'assets/fsociety-ui.js';
+      uiScript.defer = true;
+      (document.body || document.head).appendChild(uiScript);
     }
     if (window.M2RAuth && window.M2RAuth.refreshHeader) {
       try { window.M2RAuth.refreshHeader(); } catch (e) {}
@@ -439,4 +466,5 @@
     applyI18n: applyI18n, renderChrome: renderChrome, reveal: reveal,
     countUp: countUp, TRACKS_META: TRACKS_META
   };
+  window.FSociety = { brand: 'FSociety', version: '1.0.0' };
 })();
