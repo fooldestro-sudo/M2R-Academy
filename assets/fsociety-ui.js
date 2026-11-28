@@ -50,6 +50,7 @@
   var cleanups = [];
   var timers = { clock: 0, cards: 0 };
   var mountedVm = null;
+  var motionUnsub = null;
   var pageHidden = false;
 
   /** Emit at most one concise warning for unavailable optional dependencies. */
@@ -97,6 +98,18 @@
       /* preference watching is optional */
     }
     return function () {};
+  }
+
+  /** Keep one widget motion watcher alive across bfcache restores. */
+  function watchWidgetMotion(vm) {
+    if (!vm) return;
+    if (motionUnsub) {
+      try { motionUnsub(); } catch (ignored) {}
+      motionUnsub = null;
+    }
+    motionUnsub = watchMotion(function () {
+      startTimers(vm);
+    });
   }
 
   /** Run a callback once the document is safe to modify. */
@@ -282,6 +295,7 @@
       mountedVm = host.__fsocietyVm;
       updateWidgetLanguage(mountedVm);
       startTimers(mountedVm);
+      watchWidgetMotion(mountedVm);
       return;
     }
     var labels = widgetLabels();
@@ -290,7 +304,7 @@
       '<h2 class="fsociety-widget__title">{{ labels.title }}</h2>',
       '<dl class="fsociety-widget__list">',
       '<div class="fsociety-widget__row"><dt>{{ labels.clock }}</dt><dd>{{ clock }}</dd></div>',
-      '<div class="fsociety-widget__row"><dt>{{ labels.status }}</dt><dd role="status" aria-live="polite">{{ status }}</dd></div>',
+      '<div class="fsociety-widget__row"><dt>{{ labels.status }}</dt><dd><span role="status" aria-live="polite">{{ status }}</span></dd></div>',
       '<div class="fsociety-widget__row"><dt>{{ labels.cards }}</dt><dd>{{ cards }}</dd></div>',
       '</dl>',
       '</section>'
@@ -311,9 +325,7 @@
     mountedVm = vm;
     clearFallback();
     startTimers(vm);
-    cleanups.push(watchMotion(function () {
-      startTimers(vm);
-    }));
+    watchWidgetMotion(vm);
   }
 
   /** Mount the widget or show a static fallback; never rejects. */
@@ -503,6 +515,13 @@
         /* no-op */
       }
       try {
+        if (typeof renderer.forceContextLoss === 'function') {
+          renderer.forceContextLoss();
+        }
+      } catch (ignored) {
+        /* no-op */
+      }
+      try {
         renderer.dispose();
       } catch (ignored) {
         /* no-op */
@@ -585,6 +604,10 @@
       }
     }
     cleanups = [];
+    if (motionUnsub) {
+      try { motionUnsub(); } catch (ignored) {}
+      motionUnsub = null;
+    }
   }
 
   function boot() {
@@ -595,6 +618,7 @@
           pageHidden = false;
           updateWidgetLanguage(mountedVm);
           startTimers(mountedVm);
+          watchWidgetMotion(mountedVm);
           initHeroScene();
         }
       }, false);

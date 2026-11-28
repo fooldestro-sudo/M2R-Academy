@@ -15,11 +15,11 @@
       'nav.admin': 'الإدارة', 'nav.logout': 'خروج', 'nav.menu': 'القائمة',
       'lang.name': 'EN',
       'footer.about_t': 'عن FSociety',
-      'footer.about_x': 'أكاديمية عربية: برمجة وشطرنج باللهجة المصرية — التفاصيل والأسعار على واتساب.',
+      'footer.about_x': 'FSociety عربية: برمجة وشطرنج باللهجة المصرية — التفاصيل والأسعار على واتساب.',
       'footer.links_t': 'روابط سريعة', 'footer.tracks_t': 'التراكات', 'footer.sources_t': 'المصادر',
       'footer.rights': '© 2025 FSociety — جميع الحقوق محفوظة.',
       'footer.disclaimer': 'محتوى تعليمي فقط — المحتوى المرئي ملك أصحابه.',
-      'hero.badge': 'FSociety • أكاديمية عربية • باللهجة المصرية • التفاصيل واتساب',
+      'hero.badge': 'FSociety • عربية • باللهجة المصرية • التفاصيل واتساب',
       'hero.title': 'تعلّم. <span>تدرّب.</span> احترف.',
       'hero.sub': 'FSociety: برمجة وشطرنج — كورسات مرتبة من الصفر للاحتراف، من غير حسابات ولا تعقيد.',
       'hero.cta_courses': 'ابدأ التعلم', 'hero.cta_how': 'إزاي بيشتغل؟',
@@ -41,7 +41,7 @@
       'how.2t': 'هات كود Appline', 'how.2x': 'ابعت الكود لينا على واتساب واستلم كود الفتح.',
       'how.3t': 'اتفتح واتعلّم', 'how.3x': 'اتفرج بتقدّم محفوظ واجمع نقط.',
       'common.view': 'استكشف ←', 'common.coming': 'قريباً', 'common.videos': 'فيديو',
-      'common.parts': 'أجزاء', 'common.loading': 'بيحمّل…', 'common.retry': 'حاول تاني',
+      'common.parts': 'أجزاء', 'common.loading': 'بيحمّل…', 'common.retry': 'حاول تاني', 'motion.pause': 'إيقاف الحركة', 'motion.resume': 'استئناف الحركة',
       'common.load_fail': 'المحتوى متحملش. اتأكد من النت وحاول تاني.',
       'about.hero_t': 'من نحن', 'about.hero_s': 'قصتنا وهدفنا وطريقتنا.',
       'story.t': 'قصتنا',
@@ -50,7 +50,7 @@
       'vision.t': 'رؤيتنا', 'vision.x': 'أكبر مجتمع تعلّم عربي: ناس بتتعلم، بتنافس، وبتشتغل.',
       'method.t': 'طريقة المذاكرة',
       'method.x': 'ذاكر على سرعتك: كل تراك متقسم أجزاء وكل جزء فيديوهات بالترتيب. بتاخد كود، تبعته Appline على واتساب، يجيلك كود الفتح — المشاهدة من غير حساب، الحساب بس للنقط والترتيب.',
-      'founders.t': 'المؤسسون', 'role.founder': 'مؤسس الأكاديمية', 'role.tba': 'الدور قريباً',
+      'founders.t': 'المؤسسون', 'role.founder': 'مؤسس FSociety', 'role.tba': 'الدور قريباً',
       'quote.t': 'كلام يشجعك',
       'quote.x': '«محدش اتولد محترف — كل خبير كان مبتدئ قرر ميبطلش.»',
       'faq.t': 'أسئلة شائعة',
@@ -58,7 +58,7 @@
       'faq.q2': 'محتاج حساب عشان أتفرج؟', 'faq.a2': 'لأ. التصفح والمشاهدة بعد الفتح من غير حساب. الحساب بس عشان النقط والترتيب.',
       'faq.q3': 'إزاي بفتح كورس؟', 'faq.a3': 'اختار الجزء، خد الكود، ابعته على واتساب Appline، هيوصلك كود الفتح.',
       'faq.q4': 'الشهادات معتمدة؟',       'faq.a4': 'لأ — دي منصة تعليم عملي. المهارة اللي هتكتسبها هي الشهادة الحقيقية.',
-      'faq.q5': 'أقدر أشارك بمشروعي؟', 'faq.a5': 'أكيد! ابعته على واتساب الأكاديمية وهنضيفه لمعرض المشاريع.',
+      'faq.q5': 'أقدر أشارك بمشروعي؟', 'faq.a5': 'أكيد! ابعته على واتساب FSociety وهنضيفه لمعرض المشاريع.',
       'faq.q6': 'الفيديوهات بتتحمل؟', 'faq.a6': 'المشاهدة جوه المنصة بس للحفاظ على حقوق أصحاب المحتوى.',
       'courses.t': 'الكورسات', 'courses.sub': 'اختار التراك المناسب وابدأ.',
       'detail.back': '← كل التراكات', 'detail.back_track': '← رجوع للتراك',
@@ -129,7 +129,7 @@
       'nav.admin': 'Admin', 'nav.logout': 'Log out', 'nav.menu': 'Menu',
       'lang.name': 'عربي',
       'footer.about_t': 'About FSociety',
-      'footer.about_x': 'An Arabic academy: programming and chess in Egyptian Arabic — details and pricing on WhatsApp.',
+      'footer.about_x': 'An Arabic FSociety hub: programming and chess in Egyptian Arabic — details and pricing on WhatsApp.',
       'footer.links_t': 'Quick links', 'footer.tracks_t': 'Tracks', 'footer.sources_t': 'Sources',
       'footer.rights': '© 2025 FSociety — All rights reserved.',
       'footer.disclaimer': 'Educational content only — videos belong to their owners.',
@@ -155,7 +155,7 @@
       'how.2t': 'Get Appline code', 'how.2x': 'Send us the code on WhatsApp and receive the unlock code.',
       'how.3t': 'Unlock & learn', 'how.3x': 'Watch with saved progress and collect points.',
       'common.view': 'Explore →', 'common.coming': 'Soon', 'common.videos': 'videos',
-      'common.parts': 'parts', 'common.loading': 'Loading…', 'common.retry': 'Retry',
+      'common.parts': 'parts', 'common.loading': 'Loading…', 'common.retry': 'Retry', 'motion.pause': 'Pause motion', 'motion.resume': 'Resume motion',
       'common.load_fail': 'Content failed to load. Check connection and retry.',
       'about.hero_t': 'About us', 'about.hero_s': 'Our story, goal and method.',
       'story.t': 'Our story',
@@ -164,7 +164,7 @@
       'vision.t': 'Vision', 'vision.x': 'The biggest Arab learning community: learning, competing, working.',
       'method.t': 'Learning method',
       'method.x': 'Learn at your pace: every track is split into parts, videos in order. Take a code, send it to Appline on WhatsApp, get the unlock code — no account needed to watch; account is only for points and ranks.',
-      'founders.t': 'Founders', 'role.founder': 'Academy founder', 'role.tba': 'Role soon',
+      'founders.t': 'Founders', 'role.founder': 'FSociety founder', 'role.tba': 'Role soon',
       'quote.t': 'Fuel', 'quote.x': '"Nobody is born a pro — every expert was a beginner who refused to quit."',
       'faq.t': 'FAQ',
       'faq.q1': 'Are courses free?', 'faq.a1': 'No — courses are paid. Details and pricing on WhatsApp.',
@@ -268,6 +268,10 @@
     Array.prototype.forEach.call(scope.querySelectorAll('[data-i18n-aria]'), function (el) {
       el.setAttribute('aria-label', t(el.getAttribute('data-i18n-aria')));
     });
+    var motionBtn = document.getElementById('marquee-toggle');
+    if (motionBtn) {
+      motionBtn.textContent = t(motionBtn.getAttribute('aria-pressed') === 'true' ? 'motion.resume' : 'motion.pause');
+    }
   }
 
   function setLang(lang) {
@@ -304,20 +308,27 @@
     catch (e) { return null; }
   }
 
+  var revealObserver = null;
+
   function reveal(scope) {
     try {
+      var nodes = (scope || document).querySelectorAll('[data-reveal]');
       if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        (scope || document).querySelectorAll('[data-reveal]').forEach(function (el) {
+        Array.prototype.forEach.call(nodes, function (el) {
           el.classList.add('revealed');
         });
         return;
       }
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (en.isIntersecting) { en.target.classList.add('revealed'); io.unobserve(en.target); }
-        });
-      }, { threshold: 0.12 });
-      (scope || document).querySelectorAll('[data-reveal]').forEach(function (el) { io.observe(el); });
+      if (!revealObserver) {
+        revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('revealed'); revealObserver.unobserve(en.target); }
+          });
+        }, { threshold: 0.12 });
+      }
+      Array.prototype.forEach.call(nodes, function (el) {
+        if (!el.classList.contains('revealed')) revealObserver.observe(el);
+      });
     } catch (e) {}
   }
 
@@ -367,9 +378,9 @@
       h.innerHTML =
         '<div class="site-header__inner">' +
         '<a class="site-header__brand" href="index.html">' +
-        '<img class="site-header__logo" src="assets/logo.svg?v=2" alt="FSociety" />' +
+        '<img class="site-header__logo" src="assets/logo.svg?v=2" alt="" />' +
         '<span>' + esc(t('brand')) + '</span></a>' +
-        '<button class="hamburger" id="nav-toggle" aria-label="' + esc(t('nav.menu')) + '">☰</button>' +
+        '<button class="hamburger" id="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="' + esc(t('nav.menu')) + '">☰</button>' +
         '<nav class="site-nav" id="site-nav" aria-label="main">' +
         L('index', 'nav.home') + L('about', 'nav.about') + L('courses', 'nav.courses') +
         L('projects', 'nav.projects') + L('leaderboard', 'nav.leaderboard') + L('contact', 'nav.contact') +
@@ -378,7 +389,10 @@
         esc(t('lang.name')) + '</button></div></div>';
       var tg = document.getElementById('nav-toggle');
       if (tg) tg.addEventListener('click', function () {
-        document.getElementById('site-nav').classList.toggle('site-nav--open');
+        var nav = document.getElementById('site-nav');
+        if (!nav) return;
+        var open = nav.classList.toggle('site-nav--open');
+        tg.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
       // Falcon-style glass: solidify header after scroll.
       try {
@@ -415,11 +429,11 @@
       }
       f.className = 'site-footer';
       f.innerHTML =
-        '<div class="site-footer__inner"><div><h3>' + esc(t('brand')) + '</h3>' +
+        '<div class="site-footer__inner"><div><h2>' + esc(t('brand')) + '</h2>' +
         '<p><strong>' + esc(t('footer.about_t')) + '</strong><br>' + esc(t('footer.about_x')) + '</p></div>' +
-        '<div><h3>' + esc(t('footer.links_t')) + '</h3>' + links + '</div>' +
-        '<div><h3>' + esc(t('footer.tracks_t')) + '</h3>' + tracks + '</div>' +
-        '<div><h3>' + esc(t('footer.sources_t')) + '</h3><ul>' +
+        '<div><h2>' + esc(t('footer.links_t')) + '</h2>' + links + '</div>' +
+        '<div><h2>' + esc(t('footer.tracks_t')) + '</h2>' + tracks + '</div>' +
+        '<div><h2>' + esc(t('footer.sources_t')) + '</h2><ul>' +
         '<li>Elzero Web School</li><li>codeZone</li><li>Codezilla</li>' +
         '<li>Takkat Chess</li><li>Udemy</li></ul></div></div>' +
         '<div class="site-footer__bottom">' + esc(t('footer.rights')) + '<br>' +
@@ -458,6 +472,16 @@
   document.addEventListener('DOMContentLoaded', function () {
     renderChrome();
     applyI18n();
+    var motionBtn = document.getElementById('marquee-toggle');
+    if (motionBtn) {
+      motionBtn.addEventListener('click', function () {
+        var marquee = document.getElementById('sources-marquee');
+        if (!marquee) return;
+        var paused = marquee.classList.toggle('marquee--paused');
+        motionBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+        motionBtn.textContent = t(paused ? 'motion.resume' : 'motion.pause');
+      });
+    }
   });
 
   window.M2R = {
