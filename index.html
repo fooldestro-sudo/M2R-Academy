@@ -23,7 +23,7 @@
 </head>
 <body data-page="index">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
-  <div id="site-header"></div>
+  <header id="site-header"></header>
   <main id="main">
     <div class="container">
       <div id="announce" hidden></div>
@@ -109,10 +109,11 @@
       </section>
 
       <section class="section" data-reveal aria-label="sources">
-        <div class="marquee"><div class="marquee__track" id="sources-track">
+        <div class="marquee" id="sources-marquee"><div class="marquee__track" id="sources-track">
           <span class="chip">Elzero Web School</span><span class="chip">codeZone</span><span class="chip">Codezilla</span><span class="chip">Takkat Chess</span><span class="chip">Udemy</span>
           <span class="chip">Elzero Web School</span><span class="chip">codeZone</span><span class="chip">Codezilla</span><span class="chip">Takkat Chess</span><span class="chip">Udemy</span>
         </div></div>
+        <button class="marquee__toggle" id="marquee-toggle" type="button" aria-pressed="false" data-i18n="motion.pause">إيقاف الحركة</button>
       </section>
       <section class="join-cta" data-reveal>
         <p class="eyebrow" data-i18n="contact.t">Contact</p>
@@ -125,7 +126,7 @@
       </section>
     </div>
   </main>
-  <div id="site-footer"></div>
+  <footer id="site-footer"></footer>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   <script src="assets/site.js"></script>
   <script src="assets/firebase.js"></script>
