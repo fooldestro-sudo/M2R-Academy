@@ -1,4 +1,4 @@
-# target001 — M2R-Academy target + full build record
+# target001 — FSociety target + full build record
 
 > Owner-approved target. Amends `M2R-Spec.md` §13: Firebase is allowed
 > **only** for accounts, leaderboard, and admin (site stays static on Pages).
@@ -61,7 +61,7 @@ M2R-Academy/
 7. Per-user data isolation (`eduportal.*.<username>`) + legacy migration (33 checks).
 8. Firebase Spark email accounts + sign-up screen + Firestore sync (15 checks,
    demo fallback until keys pasted — keys never arrived).
-9. Rebrand OAW → **M2R-Academy** (storage keys preserved); `M2R-Spec.md` written
+9. Rebrand OAW → **FSociety** (storage keys preserved); `M2R-Spec.md` written
    (corrected) + pushed; repo + folders renamed; backup kept at
    `Documents/M2R-Academy`.
 10. **This file**: target locked — portfolio/about/courses/leaderboard/contact/

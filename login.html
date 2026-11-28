@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="M2R-Academy — Log in" />
-  <title>M2R-Academy — Login</title>
+  <meta name="description" content="FSociety — Log in" />
+  <title>FSociety — Login</title>
   <link rel="canonical" href="https://fooldestro-sudo.github.io/M2R-Academy/login.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="M2R-Academy" />
-  <meta property="og:title" content="M2R-Academy — Log in" />
-  <meta property="og:description" content="M2R-Academy — Log in" />
+  <meta property="og:site_name" content="FSociety" />
+  <meta property="og:title" content="FSociety — Log in" />
+  <meta property="og:description" content="FSociety — Log in" />
   <meta property="og:url" content="https://fooldestro-sudo.github.io/M2R-Academy/login.html" />
   <meta property="og:image" content="https://fooldestro-sudo.github.io/M2R-Academy/assets/logo.svg" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="M2R-Academy — Log in" />
-  <meta name="twitter:description" content="M2R-Academy — Log in" />
+  <meta name="twitter:title" content="FSociety — Log in" />
+  <meta name="twitter:description" content="FSociety — Log in" />
   <link rel="stylesheet" href="assets/styles.css" />
   <link rel="icon" href="assets/logo.svg?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -23,7 +23,7 @@
 </head>
 <body data-page="login">
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
-  <div id="site-header"></div>
+  <header id="site-header"></header>
   <main class="container container--narrow" id="main">
     <div class="auth-card">
       <h1 class="auth-card__title" data-i18n="auth.login_t">Log in</h1>
@@ -43,7 +43,7 @@
       <p class="auth-switch"><span data-i18n="auth.no_account">New here?</span> <a class="btn-link" id="to-signup" href="signup.html" data-i18n="auth.create_link">Sign up</a></p>
     </div>
   </main>
-  <div id="site-footer"></div>
+  <footer id="site-footer"></footer>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
   <script src="assets/site.js"></script>
   <script src="assets/firebase.js"></script>
@@ -70,6 +70,18 @@
           err.textContent = window.M2R.t('auth.err_fill'); err.hidden = false; return;
         }
         err.hidden = true;
+        var btn = document.querySelector('#login-form button[type="submit"]');
+        if (btn) {
+          btn.disabled = true;
+          btn.setAttribute('aria-busy', 'true');
+          btn.textContent = window.M2R.t('common.loading');
+        }
+        var restoreButton = function () {
+          if (!btn) return;
+          btn.disabled = false;
+          btn.removeAttribute('aria-busy');
+          btn.textContent = window.M2R.t('auth.signin');
+        };
         window.M2RAuth.login(email, pass).then(function () {
           return window.M2RAuth.pullCloud();
         }).then(function () {
@@ -82,7 +94,7 @@
           }
         }).catch(function (e) {
           err.textContent = window.M2R.t(window.M2RAuth.errKey(e)); err.hidden = false;
-        });
+        }).finally(restoreButton);
       });
     });
   </script>
