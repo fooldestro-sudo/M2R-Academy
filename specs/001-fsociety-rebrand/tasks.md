@@ -76,7 +76,7 @@
 - [x] [Verify] Toggle AR/EN while the Vue widget is mounted; confirm the widget stays mounted and its labels update in place.
 - [x] [Verify] Simulate bfcache restore; confirm the Three.js canvas is recreated after `pagehide` disposal.
 - [x] [Verify] Emulate reduced motion; confirm computed durations are `0s` and the clock does not tick.
-- [ ] Verify all acceptance scenarios above pass, then publish the corrected branch state to the open PR. Published through the authenticated GitHub browser session; PR #1 is open against `main`.
+- [x] Verify all acceptance scenarios above pass, then publish the corrected branch state to the open PR. Published through the authenticated GitHub browser session; PR #1 is open against `main`.
 
 ## Verification evidence
 
@@ -94,4 +94,4 @@
 - CDN failure simulation: localized fallback shown with content/nav intact; pinned CDN restored and final reload showed zero console errors.
 - Audit fixes: `@axe-core/cli@4.13.0 --exit` reported zero violations on local `index.html`, `login.html`, and `signup.html`; semantic `header`/`footer` hosts are 14/14; marquee pause control is 44px with `aria-pressed`; login submit shows `Loading…`, `aria-busy=true`, and restores after failure.
 - GitHub publication: branch `feature/fsociety-rebrand` created from `main` without force-push or history rewrite; PR #1 opened at `https://github.com/fooldestro-sudo/M2R-Academy/pull/1` and kept current through the authenticated browser session.
-- Remote tree comparison: final grayscale publication must report `DIFFERENT=0`, `MISSING_REMOTE=0`, and `ERRORS=0` against raw files on `feature/fsociety-rebrand`.
+- Remote tree comparison after publication reported `LOCAL_FILES=44`, `DIFFERENT=0`, `MISSING_REMOTE=0`, and `ERRORS=0` against raw files on `feature/fsociety-rebrand`. The follow-up commits were made directly to that branch through the authenticated GitHub browser session; no force-push or history rewrite occurred.
