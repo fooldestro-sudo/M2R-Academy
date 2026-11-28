@@ -2,7 +2,7 @@
  * FSociety UI enhancements (progressive enhancement only).
  *
  * - Vue 3 global build mounts a compact, accessible system-status widget.
- * - Three.js ES module draws a subtle phosphor-green particle field in .hero-split.
+ * - Three.js ES module draws a subtle neutral silver-gray particle field in .hero-split.
  *
  * Loaded as a deferred script by assets/site.js. This file never touches
  * window.M2R, window.M2RAuth or window.M2RFirebase.
@@ -417,7 +417,7 @@
     var geometry = new THREE.BufferGeometry();
     geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
     var material = new THREE.PointsMaterial({
-      color: 0x00FF66,
+      color: 0xB8B8B8,
       size: 0.045,
       transparent: true,
       opacity: 0.72,

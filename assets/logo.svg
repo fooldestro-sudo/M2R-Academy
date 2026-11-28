@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FSociety">
   <title>FSociety</title>
-  <path d="M32 3 57 13v18c0 14.4-10.2 24.5-25 29C17.2 55.5 7 45.4 7 31V13L32 3Z" fill="#050505" stroke="#00FF66" stroke-width="3" stroke-linejoin="round"/>
-  <text x="32" y="41" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="26" fill="#00FF66">FS</text>
-  <path d="M19 48h26" stroke="#00FF66" stroke-width="2" opacity=".75"/>
+  <path d="M32 3 57 13v18c0 14.4-10.2 24.5-25 29C17.2 55.5 7 45.4 7 31V13L32 3Z" fill="#050505" stroke="#B8B8B8" stroke-width="3" stroke-linejoin="round"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="26" fill="#F2F2F2">FS</text>
+  <path d="M19 48h26" stroke="#B8B8B8" stroke-width="2" opacity=".75"/>
 </svg>
