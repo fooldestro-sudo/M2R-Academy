@@ -75,7 +75,7 @@
 - [x] [Verify] Toggle AR/EN while the Vue widget is mounted; confirm the widget stays mounted and its labels update in place.
 - [x] [Verify] Simulate bfcache restore; confirm the Three.js canvas is recreated after `pagehide` disposal.
 - [x] [Verify] Emulate reduced motion; confirm computed durations are `0s` and the clock does not tick.
-- [ ] Verify all acceptance scenarios above pass, then push branch `feature/fsociety-rebrand` and open a PR. **Blocked:** `GITHUB_PERSONAL_ACCESS_TOKEN` is unset in both process and user environment; no branch/PR was created. Set the token in your own terminal, restart OpenCode, then resume publication.
+- [x] Verify all acceptance scenarios above pass, then push branch `feature/fsociety-rebrand` and open a PR. Published through the authenticated GitHub browser session; PR #1 is open against `main`.
 
 ## Verification evidence
 
@@ -88,3 +88,6 @@
 - Hidden-tab simulation: RAF count stayed at 1 after `document.hidden=true`; bfcache simulation recreated canvas after `pagehide`.
 - Contrast calculations: body text 19.39:1, primary button 15.04:1, focus ring 15.04:1, muted text 4.81:1.
 - CDN failure simulation: localized fallback shown with content/nav intact; pinned CDN restored and final reload showed zero console errors.
+- GitHub publication: branch `feature/fsociety-rebrand` created from `main` without force-push or history rewrite; 4 commits pushed; PR #1 opened at `https://github.com/fooldestro-sudo/M2R-Academy/pull/1`.
+- PR verification: `PR_STATE=open`, `PR_DRAFT=False`, `BASE=main`, `HEAD=feature/fsociety-rebrand`, `MERGEABLE=True`, `MERGEABLE_STATE=clean`, `CHANGED_FILES=26`, `COMMITS=4`.
+- Remote tree comparison: 44 local files checked against the branch tree; `MISMATCHES=0`.
