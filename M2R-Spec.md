@@ -77,19 +77,19 @@ M2R-Academy/
 
 ## 4. Design System
 
-### Colors (CSS Variables in `:root` — FSociety near-black + phosphor green)
+### Colors (CSS Variables in `:root` — FSociety near-black + neutral gray)
 ```css
 --bg-primary: #050505;      /* Near-black */
---bg-secondary: #0A0F0B;    /* Panel */
---bg-card: #0E140F;         /* Cards */
---accent: #00FF66;          /* Phosphor green brand */
---accent-hover: #6BFF9E;    /* Light phosphor green */
---text-primary: #E8FFEF;    /* Off-white */
---text-secondary: #8FB79A;  /* Muted sage */
---success: #00FF66;
---warning: #f59e0b;
---danger: #ef4444;
---border: #173322;
+--bg-secondary: #0B0B0B;    /* Panel */
+--bg-card: #121212;         /* Cards */
+--accent: #B8B8B8;          /* Neutral silver-gray brand */
+--accent-hover: #FFFFFF;    /* White hover */
+--text-primary: #F2F2F2;    /* Near-white */
+--text-secondary: #A3A3A3;  /* Muted gray */
+--success: var(--accent);
+--warning: var(--accent-hover);
+--danger: var(--accent);
+--border: #2A2A2A;
 ```
 
 ### Typography
